@@ -2,6 +2,17 @@
     ViewData["Title"] = "ASP.NET Core MVC + Vite";
 }
 
+@section Styles
+{
+	<link rel="stylesheet" vite-href="~/src/scripts/views/home/page.ts" />
+}
+
+<section>
+	<h2 class="title">
+		Этот шаблон демонстрирует интеграцию Vite 8 в ASP.NET Core MVC без смешивания серверного и клиентского кода.
+	</h2>
+</section>
+
 <section class="hero-panel">
     <div class="hero-panel__copy">
         <p class="eyebrow">ASP.NET Core MVC + Vite 8</p>
@@ -63,3 +74,8 @@
         </p>
     </article>
 </section>
+
+@section Scripts
+{
+	<script vite-src="~/src/scripts/views/home/page.ts" type="module"></script>
+}

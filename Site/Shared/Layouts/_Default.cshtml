@@ -4,7 +4,24 @@
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>@ViewData["Title"] - Site</title>
-        <link rel="stylesheet" vite-href="~/src/main.ts" />
+        <style>
+	        :root {
+		        --page-bg:
+			        radial-gradient(circle at top left, rgba(225, 130, 57, 0.16), transparent 32%),
+			        radial-gradient(circle at top right, rgba(24, 110, 87, 0.16), transparent 36%),
+			        linear-gradient(180deg, #fbf4ea 0%, #f5efe7 48%, #ece8df 100%);
+		        --panel: rgba(255, 251, 246, 0.84);
+		        --panel-strong: rgba(255, 251, 246, 0.96);
+		        --stroke: rgba(57, 48, 40, 0.14);
+		        --ink: #201a14;
+		        --muted: #65584b;
+		        --accent: #a54f24;
+		        --accent-strong: #7d3816;
+		        --shadow: 0 24px 80px rgba(70, 53, 39, 0.12);
+	        }
+        </style>
+        <link rel="stylesheet" vite-href="~/src/scripts/main.ts" />
+        @await RenderSectionAsync("Styles", required: false)
     </head>
     <body class="site-shell"
           data-controller="@ViewContext.RouteData.Values["controller"]"
@@ -44,7 +61,7 @@
                 </div>
             </div>
         </footer>
-        <script type="module" vite-src="~/src/main.ts" asp-append-version="true"></script>
+        <script type="module" vite-src="~/src/scripts/main.ts" asp-append-version="true"></script>
         @await RenderSectionAsync("Scripts", required: false)
     </body>
 </html>

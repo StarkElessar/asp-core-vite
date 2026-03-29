@@ -1,4 +1,4 @@
-import './styles/site.css';
+import '@/styles/main.scss';
 
 const runtimeState = document.querySelector<HTMLElement>('[data-runtime-state]');
 const localTime = document.querySelector<HTMLElement>('[data-local-time]');

@@ -2,6 +2,17 @@
     ViewData["Title"] = "Privacy";
 }
 
+@section Styles
+{
+	<link rel="stylesheet" vite-href="~/src/scripts/views/privacy/page.ts" />
+}
+
+<section>
+	<h2 class="title">
+		Этот шаблон демонстрирует интеграцию Vite 8 в ASP.NET Core MVC без смешивания серверного и клиентского кода.
+	</h2>
+</section>
+
 <section class="content-panel">
     <p class="eyebrow">Privacy</p>
     <h1 class="display-title display-title--small">
@@ -12,3 +23,8 @@
         а Vite-пакет остаётся общим источником стилей и клиентских скриптов.
     </p>
 </section>
+
+@section Scripts
+{
+	<script vite-src="~/src/scripts/views/privacy/page.ts" type="module"></script>
+}
