@@ -21,3 +21,5 @@ lerna-debug.log*
 .idea/
 **/.vscode/*
 !**/.vscode/extensions.json
+
+PLAN.md
