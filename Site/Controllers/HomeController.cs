@@ -6,16 +6,19 @@ namespace Site.Controllers;
 
 public class HomeController : Controller
 {
+    [HttpGet("/", Name = "home")]
     public IActionResult Index()
     {
         return View();
     }
 
+    [HttpGet("/privacy-policy", Name = "privacy-policy")]
     public IActionResult Privacy()
     {
         return View();
     }
 
+    [HttpGet("/error/{id:int?}", Name = "error")]
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
     public IActionResult Error(int? id = null)
     {
