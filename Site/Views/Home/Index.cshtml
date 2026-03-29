@@ -1,0 +1,65 @@
+﻿@{
+    ViewData["Title"] = "ASP.NET Core MVC + Vite";
+}
+
+<section class="hero-panel">
+    <div class="hero-panel__copy">
+        <p class="eyebrow">ASP.NET Core MVC + Vite 8</p>
+        <h1 class="display-title">Сервер рендерит Razor views, а фронтенд собирается отдельно в <code>wwwroot/build</code>.</h1>
+        <p class="lead-copy">
+            Папка <code>ClientApp</code> теперь отвечает за стили, скрипты, dev-server и production build,
+            не перетирая корневую статику в <code>wwwroot</code>.
+        </p>
+        <div class="hero-panel__actions">
+            <a class="btn btn-dark btn-lg" asp-controller="Home" asp-action="Privacy">Открыть вторую страницу</a>
+            <span class="status-chip" data-runtime-state>Проверка dev server...</span>
+        </div>
+    </div>
+
+    <aside class="status-panel">
+        <p class="status-panel__label">Runtime</p>
+        <dl class="status-list">
+            <div>
+                <dt>Frontend</dt>
+                <dd><code>Site/ClientApp</code></dd>
+            </div>
+            <div>
+                <dt>Build output</dt>
+                <dd><code>Site/wwwroot/build</code></dd>
+            </div>
+            <div>
+                <dt>Локальное время</dt>
+                <dd data-local-time>--:--</dd>
+            </div>
+        </dl>
+    </aside>
+</section>
+
+<section class="feature-grid">
+    <article class="feature-card" data-reveal>
+        <p class="feature-card__index">01</p>
+        <h2>Контроллеры и views остаются в MVC</h2>
+        <p>
+            Серверный слой не смешивается с Vite-шаблоном. Контроллеры продолжают отдавать Razor pages,
+            а layout подключает entrypoint через Vite tag helpers.
+        </p>
+    </article>
+
+    <article class="feature-card" data-reveal>
+        <p class="feature-card__index">02</p>
+        <h2>Dev-режим стартует из ASP.NET Core</h2>
+        <p>
+            В development включён автозапуск Vite dev server через <code>Vite.AspNetCore</code>,
+            так что ручной <code>npm run dev</code> больше не обязателен.
+        </p>
+    </article>
+
+    <article class="feature-card" data-reveal>
+        <p class="feature-card__index">03</p>
+        <h2>Publish собирает фронтенд автоматически</h2>
+        <p>
+            Во время <code>dotnet publish</code> выполняются <code>npm ci</code> и <code>npm run build</code>,
+            после чего ассеты попадают в <code>wwwroot/build</code>.
+        </p>
+    </article>
+</section>
