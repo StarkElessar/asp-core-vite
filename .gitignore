@@ -5,7 +5,9 @@ bin/
 obj/
 dist/
 dist-ssr/
+build/
 logs/
+publish/
 
 *.log
 npm-debug.log*
@@ -18,5 +20,3 @@ lerna-debug.log*
 .idea/
 **/.vscode/*
 !**/.vscode/extensions.json
-
-**/wwwroot/build/
