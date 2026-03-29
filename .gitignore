@@ -8,6 +8,7 @@ dist-ssr/
 build/
 logs/
 publish/
+tmp/
 
 *.log
 npm-debug.log*
